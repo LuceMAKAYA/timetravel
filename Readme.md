@@ -2,26 +2,25 @@
 
 Site web moderne pour TimeTravel Agency, première agence de voyage temporel de luxe.
 
-## 👥 Équipe
+##  Équipe
 
 - PADOU MAKAYA Luce Frédérique
 - KACEM Salma
 - TOE Cedric Lawanango
 - GUILLET Evan
 
-## 🌐 Lien du site déployé
+##  Lien du site déployé
 
 https://timetravel-mu.vercel.app/
 
-## 🛠️ Technologies utilisées
+## Technologies utilisées
 
-- React + Vite
-- Tailwind CSS
+- CSS
 - Framer Motion (animations)
 - Lucide React (icônes)
 - Vercel (hébergement)
 
-## ✨ Fonctionnalités implémentées
+## Fonctionnalités implémentées
 
 ### PHASE 1 : Architecture ✅
 
@@ -52,7 +51,7 @@ https://timetravel-mu.vercel.app/
 - 100% fonctionnel et accessible en ligne
 - Responsive (mobile + desktop)
 
-## 📍 Destinations proposées
+##  Destinations proposées
 
 1. **Paris 1889 - Belle Époque**
    - Prix : 4 200€
@@ -67,24 +66,17 @@ https://timetravel-mu.vercel.app/
    - Durée : 6 jours
    - Michel-Ange, Léonard de Vinci, art Renaissance
 
-## 🤖 IA utilisées
+##  IA utilisées
 
 - **Génération du code** : Bolt.new (Claude 4.5 Sonnet)
 - **Chatbot** : IA conversationnelle intégrée
 - **Design** : Prompts d'IA générative
 
-## 🎨 Design
-
-- Thème sombre premium (noir + bleu nuit)
-- Accents dorés pour le luxe
-- Animations fluides Framer Motion
-- Interface responsive et intuitive
-
-## 📄 Licence
+## Licence
 
 Projet pédagogique - M1/M2 Digital & IA - Février 2026
 
-## 🎨 Design System
+## Design System
 
 | Variable         | Valeur             | Usage                |
 | ---------------- | ------------------ | -------------------- |
@@ -97,7 +89,7 @@ Projet pédagogique - M1/M2 Digital & IA - Février 2026
 
 ---
 
-## 🚢 Déploiement
+## Déploiement
 
 ### Vercel (recommandé)
 
@@ -106,7 +98,7 @@ npm i -g vercel
 vercel
 ```
 
-## 📄 Licence
+##  Licence
 
 Projet pédagogique — M1/M2 Digital & IA 2024/2025
 
