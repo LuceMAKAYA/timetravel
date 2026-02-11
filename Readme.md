@@ -2,18 +2,18 @@
 
 Site web moderne pour TimeTravel Agency, première agence de voyage temporel de luxe.
 
-## 👥 Équipe
+ Équipe
 
 - PADOU MAKAYA Luce Frédérique
 - KACEM Salma
 - TOE Cedric Lawanango
 - GUILLET Evan
 
-## 🌐 Lien du site déployé
+ Lien du site déployé
 
-https://timetravel-mu.vercel.app/
+https://timetravel-agency1.vercel.app/
 
-## 🛠️ Technologies utilisées
+ Technologies utilisées
 
 - React + Vite
 - Tailwind CSS
@@ -21,22 +21,22 @@ https://timetravel-mu.vercel.app/
 - Lucide React (icônes)
 - Vercel (hébergement)
 
-## ✨ Fonctionnalités implémentées
+ Fonctionnalités implémentées
 
-### PHASE 1 : Architecture ✅
+ PHASE 1 : Architecture 
 
 - Définition des features essentielles
 - Structure de navigation définie
 - Design responsive mobile-first
 
-### PHASE 2 : Génération du site ✅
+ PHASE 2 : Génération du site 
 
 - Génération complète avec Bolt.new (Claude Sonnet)
 - Hero section avec animation de fond
 - Navigation fluide
 - Design sombre élégant (noir + bleu nuit + accents dorés)
 
-### PHASE 3 : Intelligence Artificielle ✅
+ PHASE 3 : Intelligence Artificielle 
 
 - Chatbot IA conversationnel intégré
 - Widget flottant en bas à droite
@@ -46,13 +46,13 @@ https://timetravel-mu.vercel.app/
   - La sécurité des voyages
   - Recommandations personnalisées
 
-### PHASE 4 : Déploiement ✅
+ PHASE 4 : Déploiement 
 
 - Site déployé sur Vercel
 - 100% fonctionnel et accessible en ligne
 - Responsive (mobile + desktop)
 
-## 📍 Destinations proposées
+ Destinations proposées
 
 1. **Paris 1889 - Belle Époque**
    - Prix : 4 200€
@@ -67,24 +67,24 @@ https://timetravel-mu.vercel.app/
    - Durée : 6 jours
    - Michel-Ange, Léonard de Vinci, art Renaissance
 
-## 🤖 IA utilisées
+ IA utilisées
 
 - **Génération du code** : Bolt.new (Claude 4.5 Sonnet)
 - **Chatbot** : IA conversationnelle intégrée
 - **Design** : Prompts d'IA générative
 
-## 🎨 Design
+ Design
 
 - Thème sombre premium (noir + bleu nuit)
 - Accents dorés pour le luxe
 - Animations fluides Framer Motion
 - Interface responsive et intuitive
 
-## 📄 Licence
+ Licence
 
 Projet pédagogique - M1/M2 Digital & IA - Février 2026
 
-## 🎨 Design System
+ Design System
 
 | Variable         | Valeur             | Usage                |
 | ---------------- | ------------------ | -------------------- |
@@ -97,16 +97,16 @@ Projet pédagogique - M1/M2 Digital & IA - Février 2026
 
 ---
 
-## 🚢 Déploiement
+ Déploiement
 
-### Vercel (recommandé)
+ Vercel (recommandé)
 
 ```bash
 npm i -g vercel
 vercel
 ```
 
-## 📄 Licence
+ Licence
 
 Projet pédagogique — M1/M2 Digital & IA 2024/2025
 
